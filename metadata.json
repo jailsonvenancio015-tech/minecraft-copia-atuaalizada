@@ -1,0 +1,6 @@
+{
+  "name": "World Block: Orbis",
+  "description": "Sandbox voxel 3D offline com geração de mundo estilo Hytale (4 Zonas, biomas, cavernas, selvas subterrâneas e estruturas), 900+ blocos, modo criativo e sobrevivência, criador de blocos, skins e ferramentas de construção.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
